@@ -1,11 +1,12 @@
 name: Стена из пуниума
 description: Защищает постройки от вражеских снарядов
-type: Wall
+type: SharingWall
 health: 130
 size: 1
 flashHit: false
 chanceDeflect: 2
 deflectSound: rkst
+damageReduce: 0.82
 requirements: [
   coper/5
 ]

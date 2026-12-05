@@ -1,6 +1,6 @@
 name: Энергостена
 description: СТЕНА!
-type: Wall
+type: LoweringWall
 health: 1000
 absorbLasers: true
 size: 1
@@ -10,6 +10,7 @@ lightningLength: 4
 flashHit: false
 chanceDeflect: 13
 deflectSound: rkst
+damageReduce: 0.58
 requirements: [
   energosteklo/5
 ]

@@ -1,11 +1,12 @@
 name: Большая железная стена
 description: Защищает постройки от вражеских снарядов
-type: Wall
+type: LoweringWall
 health: 1000
 size: 2
 flashHit: false
 chanceDeflect: 8
 deflectSound: rkst
+damageReduce: 0.68
 requirements: [
   stal/20
 ]

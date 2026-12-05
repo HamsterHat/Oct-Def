@@ -1,6 +1,6 @@
 name: Большая усиленная энергостена
 description: СТЕНА!
-type: Wall
+type: LoweringWall
 absorbLasers: true
 health: 6000
 size: 2
@@ -10,6 +10,7 @@ lightningLength: 8
 flashHit: false
 chanceDeflect: 24
 deflectSound: rkst
+damageReduce: 0.38
 requirements: [
   energosteklo/10
   titan/20

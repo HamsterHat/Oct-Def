@@ -1,6 +1,6 @@
 name: Усиленная энергостена
 description: СТЕНА!
-type: Wall
+type: LoweringWall
 health: 1500
 absorbLasers: true
 size: 1
@@ -10,6 +10,7 @@ lightningLength: 8
 flashHit: false
 chanceDeflect: 19
 deflectSound: rkst
+damageReduce: 0.4
 requirements: [
   energosteklo/5
   titan/5

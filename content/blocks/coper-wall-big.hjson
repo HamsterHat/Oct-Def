@@ -1,11 +1,12 @@
 name: Большая стена из пуниума
 description: Защищает постройки от вражеских снарядов
-type: Wall
+type: SharingWall
 health: 520
 size: 2
 flashHit: false
 chanceDeflect: 3
 deflectSound: rkst
+damageReduce: 0.7
 requirements: [
   coper/20
 ]

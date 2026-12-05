@@ -1,12 +1,13 @@
 name: Стена из туньпуния
 description: Защищает постройки от вражеских снарядов. Способна поглощать лазеры.
-type: Wall
+type: StructuredWall
 health: 300
 size: 1
 flashHit: false
 chanceDeflect: 8
 deflectSound: rkst
 absorbLasers: true
+healthRemains: 0.48
 requirements: [
   titan/5
   coper/5

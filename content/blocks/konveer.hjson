@@ -1,5 +1,5 @@
 name: Конвеер
-type: conveyor
+type: SharingConveyor
 speed: 0.1
 rotate: true
 update: true
@@ -9,6 +9,7 @@ bridgeReplacement: tunel
 hasItems: true
 itemCapacity: 4
 unloadable: false 
+
 requirements: [
 	coper/1
 ]

@@ -16,7 +16,7 @@ isEnemy: false
 hittable: false
 killable: false
 targetable: false
-buildSpeed: 1.75
+buildSpeed: 0
 accel: 0.2
 drag: 0.1
 speed: 3.5

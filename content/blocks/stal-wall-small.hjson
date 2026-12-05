@@ -1,11 +1,12 @@
 name: Железная стена
 description: Защищает постройки от вражеских снарядов
-type: Wall
+type: LoweringWall
 health: 250
 size: 1
 flashHit: false
 chanceDeflect: 6
 deflectSound: rkst
+damageReduce: 0.8
 requirements: [
   stal/5
 ]

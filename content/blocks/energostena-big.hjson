@@ -1,6 +1,6 @@
 name: Большая энергостена
 description: СТЕНА!
-type: Wall
+type: LoweringWall
 absorbLasers: true
 health: 4000
 size: 2
@@ -10,6 +10,7 @@ lightningLength: 4
 flashHit: false
 chanceDeflect: 18
 deflectSound: rkst
+damageReduce: 0.49
 requirements: [
   energosteklo/10
 ]

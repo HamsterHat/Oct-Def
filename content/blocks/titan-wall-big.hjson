@@ -1,12 +1,13 @@
 name: Большая стена из туньпуния
 description: Защищает постройки от вражеских снарядов. Способна поглощать лазеры.
-type: Wall
+type: StructuredWall
 health: 1200
 size: 2
 flashHit: false
 chanceDeflect: 9
 deflectSound: rkst
 absorbLasers: true
+healthRemains: 0.63
 requirements: [
   titan/20
   coper/20
