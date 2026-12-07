@@ -28,7 +28,7 @@ ammoTypes: {
 uran: {
 	type: BasicBulletType
 	lifetime: 0
-	spawnUnit: conquer-missile
+	spawnUnit: the-true-conquer-missile
 	shootEffect: reactorExplosion
 	ammoMultiplier: 1
 }

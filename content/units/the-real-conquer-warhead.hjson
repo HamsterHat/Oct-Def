@@ -29,6 +29,7 @@ createWreck: false
 createScorch: false
 targetAir: true
 targetGround: true
+drag: 0
 weapons: [
 	{
 	shootCone: 360

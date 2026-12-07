@@ -29,13 +29,13 @@ createWreck: false
 createScorch: false
 targetAir: true
 targetGround: true
+drag: 0
 weapons: [
 	{
 	shootCone: 360
           mirror: false
           reload: 0
           predictTarget: false
-          autoTarget: true
           shootOnDeath: true
           x: 0
           shake: 9
@@ -49,7 +49,7 @@ weapons: [
 		collides: false
 		reflectable: false
 		speed: 0
-		despawnUnit: conquer-warhead
+		despawnUnit: the-real-conquer-warhead
 		killShooter: true
 	}
 	}
