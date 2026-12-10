@@ -89,7 +89,7 @@ this mod would hardly have appeared without the ideas, concepts and creativity o
 ---
 
 ## установка / installation
-1. скопируй ЭТО - `HamsterHat/OctDef` / copy THIS - `HamsterHat/OctDef`
+1. скопируй ЭТО - `HamsterHat/Oct-Def` / copy THIS - `HamsterHat/Oct-Def`
 2. Mindustry -> **Модификации (Mods)** -> **Импортировать модификацию (Import Mod)** -> **GitHub**
 3. вставляй ссылку и надейся что игра не крашнется и Пуни не угонят твою ОЗУ / paste the link and hope that the game doesn't crash and the Punies don't steal your RAM.
 
