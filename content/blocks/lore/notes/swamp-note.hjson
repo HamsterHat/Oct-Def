@@ -4,3 +4,16 @@ description: "A noteeeeeeee. Contains lore.\n\n[red]⚠⚠⚠THIS IS A NOTE BECA
 size: 1
 noteFile: "mod-swamp-note"
 rotate: true
+dissolveType: "acid"
+burnDamage: 0.0026
+
+drawCracks: false
+randomBurnDamage: 3
+randomBurnDamageChance: 0.00007
+dissolveColor1: "#d0ebabe5"
+dissolveColor2: "#9eb991e6"
+
+
+destroySound: none
+createRubble: false
+instantDeconstruct: true

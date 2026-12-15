@@ -253,7 +253,7 @@ weapons: [
                 sizeFrom: 43
                 sizeTo: 1
                 length: 280
-                lifetime: 600
+                lifetime: 1900
                 lightOpacity: 0
                 interp: circleOut
                 sizeInterp: pow5In
@@ -267,7 +267,7 @@ weapons: [
                 sizeFrom: 43
                 sizeTo: 1
                 length: 290
-                lifetime: 630
+                lifetime: 2000
                 lightOpacity: 0
                 interp: circleOut
                 sizeInterp: pow5In
@@ -281,7 +281,7 @@ weapons: [
                 sizeFrom: 59
                 sizeTo: 1
                 length: 290
-                lifetime: 600
+                lifetime: 1900
                 interp: circleOut
                 sizeInterp: pow5In
                 lightColor: ffffffFF
@@ -295,7 +295,7 @@ weapons: [
                 sizeFrom: 59
                 sizeTo: 1
                 length: 270
-                lifetime: 500
+                lifetime: 1600
                 interp: circleOut
                 sizeInterp: pow5In
                 lightColor: ffffffFF
@@ -310,7 +310,7 @@ weapons: [
                 sizeFrom: 27
                 sizeTo: 1
                 length: 300
-                lifetime: 600
+                lifetime: 1900
                 interp: circleOut
                 sizeInterp: pow5In
                 lightColor: ffffffFF
@@ -325,7 +325,7 @@ weapons: [
                 sizeFrom: 19
                 sizeTo: 1
                 length: 320
-                lifetime: 600
+                lifetime: 1900
                 interp: circleOut
                 sizeInterp: pow5In
                 lightColor: ffffffFF
@@ -472,6 +472,310 @@ weapons: [
           colorTo: ffffff00
           clip: 8192
         }
+
+
+
+
+
+
+
+
+
+
+
+
+
+{
+          type: WaveEffect
+          clip: 4000
+          lifetime: 14
+          sizeFrom: 0
+          sizeTo: 240
+          strokeFrom: 34
+          strokeTo: 34
+          colorFrom: ffd27ae0
+          colorTo: ff9a3ca0
+          interp: linear
+        }
+        {
+          type: WaveEffect
+          clip: 4000
+          lifetime: 173
+          sizeFrom: 240
+          sizeTo: 1700
+          strokeFrom: 34
+          strokeTo: 12
+          colorFrom: ffd27ad0
+          colorTo: ff9a3c60
+          interp: linear
+        }
+        {
+          type: WaveEffect
+          clip: 4000
+          lifetime: 173
+          sizeFrom: 240
+          sizeTo: 1700
+          strokeFrom: 12
+          strokeTo: 4
+          colorFrom: fff1c970
+          colorTo: ffffff30
+          interp: linear
+        }
+        {
+          type: WaveEffect
+          clip: 4000
+          startDelay: 14
+          lifetime: 190
+          sizeFrom: 150
+          sizeTo: 1560
+          strokeFrom: 20
+          strokeTo: 6
+          colorFrom: ff4a1f90
+          colorTo: b3261a30
+          interp: linear
+        }
+        {
+          type: ParticleEffect
+          clip: 4000
+          region: circle-shadow
+          lifetime: 112
+          particles: 1
+          length: 0
+          sizeFrom: 48
+          sizeTo: 240
+          sizeInterp: pow3Out
+          colorFrom: fff1c9ee
+          colorTo: ff9a3c00
+          layer: 100.6
+        }
+        {
+          type: ParticleEffect
+          clip: 4000
+          region: circle-shadow
+          lifetime: 154
+          particles: 1
+          length: 0
+          sizeFrom: 32
+          sizeTo: 190
+          sizeInterp: pow3Out
+          colorFrom: ffd27ac0
+          colorTo: ff4a1f00
+          layer: 100.5
+        }
+        {
+          type: ParticleEffect
+          clip: 4000
+          region: circle-shadow
+          lifetime: 224
+          particles: 1
+          length: 0
+          sizeFrom: 48
+          sizeTo: 270
+          sizeInterp: pow3Out
+          colorFrom: ff9a3cb0
+          colorTo: b3261a00
+          layer: 100.4
+        }
+        {
+          type: ParticleEffect
+          clip: 4000
+          startDelay: 34
+          region: circle-shadow
+          lifetime: 308
+          particles: 1
+          length: 0
+          sizeFrom: 100
+          sizeTo: 320
+          sizeInterp: pow3Out
+          colorFrom: b3261a80
+          colorTo: 4a403c00
+          layer: 100.3
+        }
+        {
+          type: ParticleEffect
+          clip: 4000
+          region: circle-shadow
+          lifetime: 130
+          particles: 14
+          baseLength: 0
+          length: 240
+          cone: 360
+          sizeFrom: 50
+          sizeTo: 130
+          interp: pow3Out
+          sizeInterp: pow2Out
+          colorFrom: ff9a3c48
+          colorTo: b3261a00
+          layer: 100.4
+        }
+        {
+          type: ParticleEffect
+          clip: 4000
+          startDelay: 28
+          region: circle-shadow
+          lifetime: 130
+          particles: 18
+          baseLength: 240
+          length: 240
+          cone: 360
+          sizeFrom: 50
+          sizeTo: 130
+          interp: pow3Out
+          sizeInterp: pow2Out
+          colorFrom: ff9a3c02
+          colorTo: b3261a00
+          layer: 100.4
+        }
+        {
+          type: ParticleEffect
+          clip: 4000
+          startDelay: 62
+          region: circle-shadow
+          lifetime: 100
+          particles: 22
+          baseLength: 480
+          length: 280
+          cone: 360
+          sizeFrom: 50
+          sizeTo: 130
+          interp: pow3Out
+          sizeInterp: pow2Out
+          colorFrom: ff9a3c02
+          colorTo: b3261a00
+          layer: 100.4
+        }
+        {
+          type: ParticleEffect
+          clip: 4000
+          region: circle-shadow
+          lifetime: 150
+          particles: 26
+          baseLength: 760
+          length: 300
+          cone: 360
+          sizeFrom: 50
+          sizeTo: 130
+          interp: pow3Out
+          sizeInterp: pow2Out
+          colorFrom: ff9a3c03
+          colorTo: b3261a00
+          layer: 100.4
+        }
+        {
+          type: ParticleEffect
+          clip: 4000
+          region: circle-shadow
+          lifetime: 200
+          particles: 30
+          baseLength: 1060
+          length: 320
+          cone: 360
+          sizeFrom: 50
+          sizeTo: 130
+          interp: pow3Out
+          sizeInterp: pow2Out
+          colorFrom: ff9a3c05
+          colorTo: b3261a00
+          layer: 100.4
+        }
+        {
+          type: ParticleEffect
+          clip: 4000
+          region: circle-shadow
+          lifetime: 250
+          particles: 34
+          baseLength: 1380
+          length: 320
+          cone: 360
+          sizeFrom: 50
+          sizeTo: 130
+          interp: pow3Out
+          sizeInterp: pow2Out
+          colorFrom: ff9a3c05
+          colorTo: b3261a00
+          layer: 100.4
+        }
+        {
+          type: ParticleEffect
+          clip: 4000
+          line: true
+          lifetime: 84
+          particles: 120
+          baseLength: 20
+          length: 760
+          cone: 360
+          lenFrom: 26
+          lenTo: 0
+          strokeFrom: 3
+          strokeTo: 0.6
+          colorFrom: fff1c9
+          colorTo: ff4a1f00
+          interp: pow3Out
+          layer: 110
+        }
+        {
+          type: ParticleEffect
+          clip: 4000
+          followParent: false
+          length: 0
+          lifetime: 112
+          particles: 1
+          cone: 0
+          region: mod-shockwavea
+          sizeFrom: 30
+          sizeTo: 900
+          colorFrom: ffffff
+          colorTo: ff9a3c00
+          baseRotation: 180
+          interp: pow3Out
+        }
+        {
+          type: ParticleEffect
+          clip: 4000
+          followParent: false
+          startDelay: 17
+          length: 0
+          lifetime: 168
+          particles: 1
+          cone: 0
+          region: mod-shockwavea
+          sizeFrom: 30
+          sizeTo: 1300
+          colorFrom: ff4a1f90
+          colorTo: b3261a00
+          baseRotation: 180
+          interp: pow3Out
+        }
+        {
+          type: ParticleEffect
+          clip: 4000
+          followParent: false
+          startDelay: 42
+          length: 0
+          lifetime: 238
+          particles: 1
+          cone: 0
+          region: mod-shockwavea
+          sizeFrom: 30
+          sizeTo: 1700
+          colorFrom: ffffff50
+          colorTo: ffffff00
+          baseRotation: 180
+          interp: pow3Out
+        }
+      
+
+
+
+
+
+
+
+
+
+
+
+
             ]
 		
 	}

@@ -1,5 +1,4 @@
-localizedName: Глушь
-description: "Враги не отдадут этот сектор даром, используйте электричество чтобы отбить атаку врага."
+
 captureWave: 16
 difficulty: 3
 alwaysUnlocked: false

@@ -4,3 +4,11 @@ description: "A note. Contains lore.\n\n[red]⚠⚠⚠THIS IS A NOTE BECAUSE NOT
 size: 1
 noteFile: "mod-vilage-note"
 rotate: true
+dissolveType: "none"
+burnDamage: 0
+drawCracks: false
+randomBurnDamageChance: 0
+
+destroySound: none
+createRubble: false
+instantDeconstruct: true

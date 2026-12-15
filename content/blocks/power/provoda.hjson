@@ -10,7 +10,7 @@ requirements: [
     coper/3
 ]
 research: {
-    parent: streamgen
+    parent: temp_gen
     requirements: [
         coper/6
     ]

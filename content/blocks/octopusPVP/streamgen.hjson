@@ -23,7 +23,7 @@ requirements: [
 category: "power" 
 
 research: {
-	parent: base-land
+	parent: temp_gen
 	requirements: [
   		stal/50
 		coper/20

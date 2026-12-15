@@ -1,0 +1,115 @@
+type: "ConsumeGenerator"
+name: "Радиоизотопный Термоэлектрический Генератор"
+description: ЧЭРЭМША
+health: 1600
+size: 4
+hasItems: true
+outputsPower: true
+breakable: true
+powerProduction: 2.6666666666666665
+consumes: {
+  items: [
+	uran/1
+  ]
+}
+requirements: [
+	coper/190
+	svinec/350
+	stal/105
+	titan/95
+]
+category: "power" 
+research: {
+	parent: dvs
+	requirements: [
+		coper/380
+		svinec/700
+		stal/210
+		titan/1290
+	]
+	objectives: [
+			{
+				type: OnSector
+				preset: shoreBase
+			}
+		]
+}
+
+
+
+itemDuration: 18000
+warmupSpeed: 0.0003	
+effectChance: 0.1	
+generateEffect: formsmoke
+consumeEffect: magmasmoke
+generateEffectRange: 16
+baseLightRadius: 110
+
+ 
+
+
+destroyBullet: {
+	          type: BulletType
+          damage: 0
+          speed: 0
+          splashDamage: 99
+          splashDamageRadius: 59.9
+          absorbable: false
+          lifetime: 0
+          pierce: false
+          hitEffect: none
+          shootEffect: none
+          smokeEffect: none
+          despawnEffect: none
+          hitSound: shockBullet
+          despawnHit: true
+          status: charged
+          statusDuration: 999
+          suppressionRange: 99.9
+          suppressionDuration: 999
+          suppressionEffectChance: 999
+          lightningColor: 55c564
+          lightning: 5
+          lightningLength: 12
+          lightningLengthRand: 6
+          lightningDamage: 9
+          lightningType: {
+            type: BulletType
+            damage: 0
+            speed: 0
+            splashDamage: 9
+            splashDamageRadius: 4
+            absorbable: false
+            lifetime: 0
+            pierce: false
+            hitEffect: none
+            shootEffect: none
+            smokeEffect: none
+            despawnEffect: none
+            hitSound: shockBullet
+            despawnHit: true
+            status: charged
+            statusDuration: 99
+            suppressionRange: 9
+            suppressionDuration: 299
+            suppressionEffectChance: 99
+          }
+}
+
+explosionRadius: 12
+explosionDamage: 99
+explodeEffect: titanSmokeLarge
+explodeSound: explosionTitan
+explosionPuddles: 60
+explosionPuddleRange: 10
+explosionPuddleAmount: 300
+explosionPuddleLiquid: stream
+explosionMinWarmup: 0
+explosionShake: 6
+explosionShakeDuration: 12
+explosionBreaksProps: true	
+explosionScorchSize: 0
+explosionIgnitionChance: 0.2
+explosionScaleIgnitionChance: true
+explosionFireballs: 2
+

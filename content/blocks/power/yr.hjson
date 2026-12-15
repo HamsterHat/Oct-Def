@@ -51,3 +51,20 @@ drawer: [
 			type: DrawDefault
 		}
 ]
+
+
+
+
+explodeEffect: reactorExplosion
+explosionPuddles: 12
+explosionPuddleRange: 18
+explosionPuddleAmount: 32
+explosionPuddleLiquid: radvoda
+explosionMinWarmup: 0.8
+explosionShake: 16
+explosionShakeDuration: 26
+explosionBreaksProps: true	
+explosionScorchSize: 0
+explosionIgnitionChance: 3
+explosionScaleIgnitionChance: true
+explosionFireballs: 2

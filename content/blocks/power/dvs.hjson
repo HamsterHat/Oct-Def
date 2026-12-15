@@ -7,7 +7,7 @@ hasItems: true
 outputsPower: true
 breakable: true
 buildCostMultiplier: 0.4
-powerProduction: 8.33
+powerProduction: 8.333333333333334
 consumes: {
   items: [
 	ugol/1
@@ -35,3 +35,21 @@ research: {
 }
 
  
+
+
+
+explosionRadius: 8
+explosionDamage: 240
+explosionPuddles: 4
+explosionPuddleRange: 1
+explosionPuddleAmount: 32
+explosionPuddleLiquid: stream
+explosionMinWarmup: 0
+explosionShake: 3
+explosionShakeDuration: 3
+explosionBreaksProps: true	
+explosionScorchSize: 0
+explosionIgnitionChance: 0.8
+explosionScaleIgnitionChance: true
+explosionFireballs: 3
+

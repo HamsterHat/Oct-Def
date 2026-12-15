@@ -45,3 +45,16 @@ requirements: [
 	coper/3000
 	svinec/800
 ]
+
+explosionPuddles: 12
+explosionPuddleRange: 18
+explosionPuddleAmount: 64
+explosionPuddleLiquid: voda
+explosionMinWarmup: 0.4
+explosionShake: 32
+explosionShakeDuration: 58
+explosionBreaksProps: true	
+explosionScorchSize: 0
+explosionIgnitionChance: 4
+explosionScaleIgnitionChance: true
+explosionFireballs: 4

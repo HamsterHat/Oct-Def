@@ -1,0 +1,96 @@
+type: TempGenerator
+name: Одноразовый Химический Генератор
+description: черемша не спеша 4 карандаша
+startingGeneration: 0.8333
+decreaseAmount: 0.0000463
+health: 100
+size: 1
+hasItems: false
+outputsPower: true
+breakable: true
+powerProduction: 8.33
+
+destroyBullet: {
+	          type: BulletType
+          damage: 0
+          speed: 0
+          splashDamage: 99
+          splashDamageRadius: 18.9
+          absorbable: false
+          lifetime: 0
+          pierce: false
+          hitEffect: none
+          shootEffect: none
+          smokeEffect: none
+          despawnEffect: none
+          hitSound: shockBullet
+          despawnHit: true
+          status: charged
+          statusDuration: 999
+          suppressionRange: 18.9
+          suppressionDuration: 999
+          suppressionEffectChance: 75
+          lightningColor: 38ecce
+          lightning: 3
+          lightningLength: 8
+          lightningLengthRand: 4
+          lightningDamage: 9
+          lightningType: {
+            type: BulletType
+            damage: 0
+            speed: 0
+            splashDamage: 9
+            splashDamageRadius: 4
+            absorbable: false
+            lifetime: 0
+            pierce: false
+            hitEffect: none
+            shootEffect: none
+            smokeEffect: none
+            despawnEffect: none
+            hitSound: shockBullet
+            despawnHit: true
+            status: charged
+            statusDuration: 60
+            suppressionRange: 8
+            suppressionDuration: 240
+            suppressionEffectChance: 75
+          }
+}
+
+explosionRadius: 3
+explosionDamage: 120
+explodeEffect: plasticExplosionFlak
+explodeSound: shockBullet
+explosionPuddles: 4
+explosionPuddleRange: 1
+explosionPuddleAmount: 32
+explosionPuddleLiquid: stream
+explosionMinWarmup: 0
+explosionShake: 3
+explosionShakeDuration: 3
+explosionBreaksProps: true	
+explosionScorchSize: 0
+explosionIgnitionChance: 0.12
+explosionScaleIgnitionChance: true
+explosionFireballs: 0
+
+
+requirements: [
+	coper/10
+	svinec/15
+	stal/15
+	titan/5
+]
+category: "power" 
+research: {
+	parent: base-land
+	requirements: [
+		coper/20
+		svinec/30
+		stal/30
+		titan/10
+	]
+}
+
+ 
